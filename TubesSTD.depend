@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1766840604 source:d:\hahah\tubesstd\tree.cpp
+	"tree.h"
+	<cstdlib>
+	<ctime>
+
+1766841644 d:\hahah\tubesstd\tree.h
+	<iostream>
+	<string>
+
+1766839698 source:d:\hahah\tubesstd\main.cpp
+	"tree.h"
+	<ctime>
+
